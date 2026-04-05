@@ -1,0 +1,20 @@
+{
+  "name": "wjwang-marketplace",
+  "description": "WJWang plugins for Claude Code",
+  "owner": { "name": "neo" },
+  "metadata": {
+    "description": "WJWang plugins for building MCP servers",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "mcp-create",
+      "version": "1.0.0",
+      "description": "Guided workflow for building MCP servers from the Asgard MCP Template",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/WJWang/mcp-create-skill.git"
+      }
+    }
+  ]
+}
